@@ -9,6 +9,7 @@
 #include "Robot.h"
 #include "Toolbox.h"
 #include "ADC.h"
+#include "UART.h"
 
 unsigned char stateRobot;
 int main (void){
@@ -28,6 +29,8 @@ int main (void){
 
     //Initialisation ADC1
     InitADC1();
+    
+    InitUART();
     
     robotState.active = 0;
 

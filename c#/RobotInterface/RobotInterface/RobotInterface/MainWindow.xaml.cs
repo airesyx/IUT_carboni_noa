@@ -45,12 +45,12 @@ namespace RobotInterface
         {
             for (int i = 0; i < robot.byteListReceived.Count; i++)
             {
-                textBoxReception.Text += robot.byteListReceived.Dequeue().ToString("X4") + " ";
+                textBoxReception.Text += robot.byteListReceived.Dequeue().ToString("X2") + " ";
             }
             
         }
         
-        private void SerialPort1_DataReceived(object sender, DataReceivedArgs e)
+        private void SerialPort1_DataReceived(object? sender, DataReceivedArgs e)
         {
             for(int i = 0; i < e.Data.Length; i++)
             {
@@ -66,10 +66,6 @@ namespace RobotInterface
         {
             textBoxReception.Clear();
         }
-        /*private void buttonSend_Click(object sender, RoutedEventArgs e)
-        {
-            SendMessage();
-        }*/
 
         private void textBoxEmission_KeyUp(object sender, KeyEventArgs e)
         {
@@ -81,12 +77,12 @@ namespace RobotInterface
 
         private void buttonTest_Click(object sender, RoutedEventArgs e)
         {
-            byte[] byteList = new byte[100];
-            for (int i = 20; i < 120; i++)
+            byte[] byteList = new byte[20];
+            for (int i = 0; i < 20; i++)
             {
-                byteList[i-20] = (byte)(i);
+                byteList[i] = (byte)(i*2);
             }
-            serialPort1.Write(byteList, 0, 100);
+            serialPort1.Write(byteList, 0, 20);
         }
 
 
