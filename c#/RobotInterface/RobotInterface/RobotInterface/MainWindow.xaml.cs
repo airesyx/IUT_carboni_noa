@@ -8,9 +8,12 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.Windows.Threading;
 
 using ExtendedSerialPort_NS;
 using System.IO.Ports;
+using System.Security.RightsManagement;
+
 
 namespace RobotInterface
 {
@@ -22,11 +25,37 @@ namespace RobotInterface
     public partial class MainWindow : Window
     {
         ExtendedSerialPort serialPort1;
+        DispatcherTimer timerAffichage;
+
+        Robot robot = new Robot();
         public MainWindow()
         {
             InitializeComponent();
-            serialPort1 = new ExtendedSerialPort("COM5", 115200, Parity.None, 8, StopBits.One);
+            serialPort1 = new ExtendedSerialPort("COM7", 115200, Parity.None, 8, StopBits.One);
+            serialPort1.DataReceived += SerialPort1_DataReceived;
             serialPort1.Open();
+
+            timerAffichage = new DispatcherTimer();
+            timerAffichage.Interval = new TimeSpan(0, 0, 0, 0, 100);
+            timerAffichage.Tick += TimerAffichage_Tick;
+            timerAffichage.Start();
+        }
+
+        private void TimerAffichage_Tick(object? sender, EventArgs e)
+        {
+            for (int i = 0; i < robot.byteListReceived.Count; i++)
+            {
+                textBoxReception.Text += robot.byteListReceived.Dequeue().ToString("X4") + " ";
+            }
+            
+        }
+        
+        private void SerialPort1_DataReceived(object sender, DataReceivedArgs e)
+        {
+            for(int i = 0; i < e.Data.Length; i++)
+            {
+                robot.byteListReceived.Enqueue(e.Data[i]);
+            }
         }
 
         private void buttonSend_Click(object sender, RoutedEventArgs e)
@@ -50,13 +79,25 @@ namespace RobotInterface
             }
         }
 
+        private void buttonTest_Click(object sender, RoutedEventArgs e)
+        {
+            byte[] byteList = new byte[100];
+            for (int i = 20; i < 120; i++)
+            {
+                byteList[i-20] = (byte)(i);
+            }
+            serialPort1.Write(byteList, 0, 100);
+        }
+
+
         private void SendMessage()
         {
             string text = textBoxEmission.Text;
             if (text != "" && text != "\n")
             {
-                serialPort1.WriteLine(text);
+                serialPort1.Write(text);
 
+                /*
                 if (textBoxReception.Text != "")
                 {
                     text = "\nRecu : " + text;
@@ -66,6 +107,7 @@ namespace RobotInterface
                     text = "Recu : " + text;
                 }
                 textBoxReception.AppendText(text);
+                */
             }
             textBoxEmission.Clear();
         }
