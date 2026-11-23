@@ -49,6 +49,10 @@ int main (void){
 // Boucle Principale
     while(1)
     {
+        
+    SendMessageDirect((unsigned char*) "123 Soleil", 10);
+    __delay32(40000000);
+
         if(robotState.active){
             if(timestamp >= 60000 || BT2){
                 robotState.active = 0;

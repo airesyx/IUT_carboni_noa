@@ -5,6 +5,7 @@
 
 #include <xc.h>
 #include "IO.h"
+#include "ChipConfig.h"
 
 void InitIO()
 {
@@ -45,8 +46,14 @@ void InitIO()
     UnlockIO(); // On unlock les registres d'entrées/sorties, ainsi que les registres des PPS
     
     //Assignation des remappable pins
+    
+#if (DEFINED_UART == 1)
     _U1RXR = 78;
     _RP79R = 0b00001;
+#elif (DEFINED_UART == 2)
+    _U1RXR = 18;
+    _RP98R = 0b0001;
+#endif
     
     LockIO(); // On lock les registres d'entrées/sorties, ainsi que les registres des PPS
 }

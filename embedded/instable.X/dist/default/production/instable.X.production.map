@@ -56,6 +56,8 @@ Archive member included to satisfy reference by file (symbol)
 
 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt_start_mode_normal.EPMeo)
                               (__crt_start_mode_normal)
+c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(delay32.EPMeo)
+                              build/default/production/main.o (___delay32)
 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt0_extendedep.o)
                               (__resetPRI)
 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(data_init_extended.o)
@@ -128,12 +130,12 @@ Default Scalar Model: Small
 
 section                    address   length (PC units)   length (bytes) (dec)
 -------                    -------   -----------------   --------------------
-.text                        0x200               0x9cc           0xeb2  (3762)
-.const                       0xbcc                0x28            0x3c  (60)
-.text                        0xbf4              0x10a0          0x18f0  (6384)
-.dinit                      0x1c94                0x32            0x4b  (75)
+.text                        0x200               0x9e8           0xedc  (3804)
+.const                       0xbe8                0x34            0x4e  (78)
+.text                        0xc1c              0x10ea          0x195f  (6495)
+.dinit                      0x1d06                0x32            0x4b  (75)
 
-                   Total "program" memory used (bytes):         0x2829  (10281) 1%
+                   Total "program" memory used (bytes):         0x28d4  (10452) 1%
 
 
 Auxflash Memory  [Origin = 0x7fc000, Length = 0x3ffa]
@@ -216,134 +218,138 @@ External Symbols in Program Memory (by address):
                   0x000326                  __T4Interrupt
                   0x000358                  __AD1Interrupt
                   0x00037e                  __DefaultInterrupt
-                  0x000384                  ___ltsf2
-                  0x000384                  ___lesf2
-                  0x000384                  ___eqsf2
-                  0x000388                  ___gtsf2
-                  0x000388                  ___gesf2
-                  0x00038c                  ___fixsfsi
-                  0x0003ce                  ___fixunssfsi
-                  0x000404                  ___floatunsisf
-                  0x000408                  __funpack
-                  0x000432                  ___subsf3x
-                  0x000432                  ___subsf3
-                  0x000444                  ___addsf3
-                  0x000444                  ___addsf3x
-                  0x00060e                  ___divsf3
-                  0x00060e                  ___divsf3x
-                  0x0007a0                  __sdivf
-                  0x0007cc                  ___mulsf3
-                  0x0007cc                  ___mulsf3x
-                  0x0008d8                  __dnrmpackf
-                  0x00092c                  __unpackdnrmf
-                  0x00098a                  __typef
-                  0x0009be                  __propnanf
-                  0x0009d0                  __spackf
-                  0x000a76                  __unpackf
-                  0x000adc                  __fcompare
-                  0x000b12                  ___floatundisf
-                  0x000b70                  __fpack
-                  0x000bbc                  __funpack2
-                  0x000bcc                  _SENSOR_COS
-                  0x000be0                  _SENSOR_SIN
-                  0x000bf4                  _main
-                  0x000e68                  _OperatingSystemLoop
-                  0x000f42                  _SetNextRobotStateInAutomaticMode
-                  0x0013e8                  _InitTimer1
-                  0x001400                  _InitTimer23
-                  0x001434                  _InitTimer4
-                  0x00144c                  _SetFreqTimer4
-                  0x0015b6                  _SetFreqTimer1
-                  0x001720                  _PWMUpdateSpeed
-                  0x00191c                  _PWMSetSpeedConsigne
-                  0x001948                  _Abs
-                  0x001972                  _Max
-                  0x0019a0                  _Min
-                  0x0019ce                  _LimitToInterval
-                  0x001a16                  _RadianToDegree
-                  0x001a4c                  _DegreeToRadian
-                  0x001a82                  _InitADC1
-                  0x001afc                  _ADC1StartConversionSequence
-                  0x001b06                  _ADCGetResult
-                  0x001b0e                  _ADCIsConversionFinished
-                  0x001b16                  _ADCClearConversionFinishedFlag
-                  0x001b20                  _InitOscillator
-                  0x001bbc                  _InitIO
-                  0x001c02                  _LockIO
-                  0x001c16                  _UnlockIO
-                  0x001c2a                  _InitPWM
-                  0x001c62                  _InitUART
+                  0x000382                  ___delay32
+                  0x0003a0                  ___ltsf2
+                  0x0003a0                  ___eqsf2
+                  0x0003a0                  ___lesf2
+                  0x0003a4                  ___gtsf2
+                  0x0003a4                  ___gesf2
+                  0x0003a8                  ___fixsfsi
+                  0x0003ea                  ___fixunssfsi
+                  0x000420                  ___floatunsisf
+                  0x000424                  __funpack
+                  0x00044e                  ___subsf3
+                  0x00044e                  ___subsf3x
+                  0x000460                  ___addsf3
+                  0x000460                  ___addsf3x
+                  0x00062a                  ___divsf3x
+                  0x00062a                  ___divsf3
+                  0x0007bc                  __sdivf
+                  0x0007e8                  ___mulsf3
+                  0x0007e8                  ___mulsf3x
+                  0x0008f4                  __dnrmpackf
+                  0x000948                  __unpackdnrmf
+                  0x0009a6                  __typef
+                  0x0009da                  __propnanf
+                  0x0009ec                  __spackf
+                  0x000a92                  __unpackf
+                  0x000af8                  __fcompare
+                  0x000b2e                  ___floatundisf
+                  0x000b8c                  __fpack
+                  0x000bd8                  __funpack2
+                  0x000bf4                  _SENSOR_COS
+                  0x000c08                  _SENSOR_SIN
+                  0x000c1c                  _main
+                  0x000e9c                  _OperatingSystemLoop
+                  0x000f76                  _SetNextRobotStateInAutomaticMode
+                  0x00141c                  _InitTimer1
+                  0x001434                  _InitTimer23
+                  0x001468                  _InitTimer4
+                  0x001480                  _SetFreqTimer4
+                  0x0015ea                  _SetFreqTimer1
+                  0x001754                  _PWMUpdateSpeed
+                  0x001950                  _PWMSetSpeedConsigne
+                  0x00197c                  _Abs
+                  0x0019a6                  _Max
+                  0x0019d4                  _Min
+                  0x001a02                  _LimitToInterval
+                  0x001a4a                  _RadianToDegree
+                  0x001a80                  _DegreeToRadian
+                  0x001ab6                  _InitADC1
+                  0x001b30                  _ADC1StartConversionSequence
+                  0x001b3a                  _ADCGetResult
+                  0x001b42                  _ADCIsConversionFinished
+                  0x001b4a                  _ADCClearConversionFinishedFlag
+                  0x001b54                  _InitOscillator
+                  0x001bf0                  _InitUART
+                  0x001c22                  _SendMessageDirect
+                  0x001c62                  _InitIO
+                  0x001ca6                  _LockIO
+                  0x001cba                  _UnlockIO
+                  0x001cce                  _InitPWM
                   0xf80004                  __FGS.sec
 
 External Symbols in Program Memory (by name):
 
-                  0x001afc                  _ADC1StartConversionSequence
-                  0x001b16                  _ADCClearConversionFinishedFlag
-                  0x001b06                  _ADCGetResult
-                  0x001b0e                  _ADCIsConversionFinished
-                  0x001948                  _Abs
-                  0x001a4c                  _DegreeToRadian
-                  0x001a82                  _InitADC1
-                  0x001bbc                  _InitIO
-                  0x001b20                  _InitOscillator
-                  0x001c2a                  _InitPWM
-                  0x0013e8                  _InitTimer1
-                  0x001400                  _InitTimer23
-                  0x001434                  _InitTimer4
-                  0x001c62                  _InitUART
-                  0x0019ce                  _LimitToInterval
-                  0x001c02                  _LockIO
-                  0x001972                  _Max
-                  0x0019a0                  _Min
-                  0x000e68                  _OperatingSystemLoop
-                  0x00191c                  _PWMSetSpeedConsigne
-                  0x001720                  _PWMUpdateSpeed
-                  0x001a16                  _RadianToDegree
-                  0x000bcc                  _SENSOR_COS
-                  0x000be0                  _SENSOR_SIN
-                  0x0015b6                  _SetFreqTimer1
-                  0x00144c                  _SetFreqTimer4
-                  0x000f42                  _SetNextRobotStateInAutomaticMode
-                  0x001c16                  _UnlockIO
+                  0x001b30                  _ADC1StartConversionSequence
+                  0x001b4a                  _ADCClearConversionFinishedFlag
+                  0x001b3a                  _ADCGetResult
+                  0x001b42                  _ADCIsConversionFinished
+                  0x00197c                  _Abs
+                  0x001a80                  _DegreeToRadian
+                  0x001ab6                  _InitADC1
+                  0x001c62                  _InitIO
+                  0x001b54                  _InitOscillator
+                  0x001cce                  _InitPWM
+                  0x00141c                  _InitTimer1
+                  0x001434                  _InitTimer23
+                  0x001468                  _InitTimer4
+                  0x001bf0                  _InitUART
+                  0x001a02                  _LimitToInterval
+                  0x001ca6                  _LockIO
+                  0x0019a6                  _Max
+                  0x0019d4                  _Min
+                  0x000e9c                  _OperatingSystemLoop
+                  0x001950                  _PWMSetSpeedConsigne
+                  0x001754                  _PWMUpdateSpeed
+                  0x001a4a                  _RadianToDegree
+                  0x000bf4                  _SENSOR_COS
+                  0x000c08                  _SENSOR_SIN
+                  0x001c22                  _SendMessageDirect
+                  0x0015ea                  _SetFreqTimer1
+                  0x001480                  _SetFreqTimer4
+                  0x000f76                  _SetNextRobotStateInAutomaticMode
+                  0x001cba                  _UnlockIO
                   0x000358                  __AD1Interrupt
                   0x00037e                  __DefaultInterrupt
                   0xf80004                  __FGS.sec
                   0x0002fa                  __T1Interrupt
                   0x00031c                  __T3Interrupt
                   0x000326                  __T4Interrupt
-                  0x000444                  ___addsf3
-                  0x000444                  ___addsf3x
-                  0x00060e                  ___divsf3
-                  0x00060e                  ___divsf3x
-                  0x000384                  ___eqsf2
-                  0x00038c                  ___fixsfsi
-                  0x0003ce                  ___fixunssfsi
-                  0x000b12                  ___floatundisf
-                  0x000404                  ___floatunsisf
-                  0x000388                  ___gesf2
-                  0x000388                  ___gtsf2
-                  0x000384                  ___lesf2
-                  0x000384                  ___ltsf2
-                  0x0007cc                  ___mulsf3
-                  0x0007cc                  ___mulsf3x
-                  0x000432                  ___subsf3
-                  0x000432                  ___subsf3x
+                  0x000460                  ___addsf3
+                  0x000460                  ___addsf3x
+                  0x000382                  ___delay32
+                  0x00062a                  ___divsf3
+                  0x00062a                  ___divsf3x
+                  0x0003a0                  ___eqsf2
+                  0x0003a8                  ___fixsfsi
+                  0x0003ea                  ___fixunssfsi
+                  0x000b2e                  ___floatundisf
+                  0x000420                  ___floatunsisf
+                  0x0003a4                  ___gesf2
+                  0x0003a4                  ___gtsf2
+                  0x0003a0                  ___lesf2
+                  0x0003a0                  ___ltsf2
+                  0x0007e8                  ___mulsf3
+                  0x0007e8                  ___mulsf3x
+                  0x00044e                  ___subsf3
+                  0x00044e                  ___subsf3x
                   0x000248                  __data_init
                   0x000248                  __data_init_extended
-                  0x0008d8                  __dnrmpackf
-                  0x000adc                  __fcompare
-                  0x000b70                  __fpack
-                  0x000408                  __funpack
-                  0x000bbc                  __funpack2
-                  0x0009be                  __propnanf
+                  0x0008f4                  __dnrmpackf
+                  0x000af8                  __fcompare
+                  0x000b8c                  __fpack
+                  0x000424                  __funpack
+                  0x000bd8                  __funpack2
+                  0x0009da                  __propnanf
                   0x00023c                  __psv_init
                   0x000200                  __resetPRI
-                  0x0007a0                  __sdivf
-                  0x0009d0                  __spackf
-                  0x00098a                  __typef
-                  0x00092c                  __unpackdnrmf
-                  0x000a76                  __unpackf
-                  0x000bf4                  _main
+                  0x0007bc                  __sdivf
+                  0x0009ec                  __spackf
+                  0x0009a6                  __typef
+                  0x000948                  __unpackdnrmf
+                  0x000a92                  __unpackf
+                  0x000c1c                  _main
 
 Memory Configuration
 
@@ -401,7 +407,7 @@ LOAD c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libfx-elf.a
                   0x000002          0x1 SHORT 0x0 ((ABSOLUTE (__reset) >> 0x10) & 0x7f)
                   0x000003          0x1 SHORT 0x0
 
-.text             0x000200        0x9cc
+.text             0x000200        0x9e8
  *(.init)
  .init            0x000200         0x48 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt0_extendedep.o)
                   0x000200                  __reset
@@ -422,65 +428,67 @@ LOAD c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libfx-elf.a
  .isr             0x00037e          0x4 default_isr
                   0x00037e                  __DefaultInterrupt
  *(.libc)
+ .libc            0x000382         0x1c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(delay32.EPMeo)
+                  0x000382                  ___delay32
  *(.libm)
  *(.libdsp)
  *(.lib*)
  .libpic30_crt_start_mode
-                  0x000382          0x2 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt_start_mode_normal.EPMeo)
-                  0x000382                  __crt_start_mode
-                  0x000382                  __crt_start_mode_normal
- .libm.eqsf2      0x000384          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
-                  0x000384                  ___lesf2
-                  0x000384                  ___ltsf2
-                  0x000384                  ___eqsf2
- .libm.gtsf2      0x000388          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
-                  0x000388                  ___gesf2
-                  0x000388                  ___gtsf2
- .libm.fixsfsi    0x00038c         0x42 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
-                  0x00038c                  ___fixsfsi
+                  0x00039e          0x2 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt_start_mode_normal.EPMeo)
+                  0x00039e                  __crt_start_mode
+                  0x00039e                  __crt_start_mode_normal
+ .libm.eqsf2      0x0003a0          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+                  0x0003a0                  ___lesf2
+                  0x0003a0                  ___ltsf2
+                  0x0003a0                  ___eqsf2
+ .libm.gtsf2      0x0003a4          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+                  0x0003a4                  ___gesf2
+                  0x0003a4                  ___gtsf2
+ .libm.fixsfsi    0x0003a8         0x42 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+                  0x0003a8                  ___fixsfsi
  .libm.fixunssfsi
-                  0x0003ce         0x36 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
-                  0x0003ce                  ___fixunssfsi
+                  0x0003ea         0x36 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+                  0x0003ea                  ___fixunssfsi
  .libm.floatunsisf
-                  0x000404          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
-                  0x000404                  ___floatunsisf
- .libm.funpack    0x000408         0x2a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
-                  0x000408                  __funpack
- .libmx           0x000432        0x1dc c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
-                  0x000432                  ___subsf3x
-                  0x000432                  ___subsf3
-                  0x000444                  ___addsf3
-                  0x000444                  ___addsf3x
- .libmx           0x00060e        0x1be c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
-                  0x00060e                  ___divsf3
-                  0x00060e                  ___divsf3x
-                  0x0007a0                  __sdivf
- .libmx           0x0007cc        0x10c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
-                  0x0007cc                  ___mulsf3
-                  0x0007cc                  ___mulsf3x
- .libmx           0x0008d8         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
-                  0x0008d8                  __dnrmpackf
- .libmx           0x00092c         0x5e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
-                  0x00092c                  __unpackdnrmf
- .libmx           0x00098a         0x34 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
-                  0x00098a                  __typef
- .libmx           0x0009be         0x12 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
-                  0x0009be                  __propnanf
- .libmx           0x0009d0         0xa6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
-                  0x0009d0                  __spackf
- .libmx           0x000a76         0x66 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
-                  0x000a76                  __unpackf
+                  0x000420          0x4 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+                  0x000420                  ___floatunsisf
+ .libm.funpack    0x000424         0x2a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+                  0x000424                  __funpack
+ .libmx           0x00044e        0x1dc c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+                  0x00044e                  ___subsf3x
+                  0x00044e                  ___subsf3
+                  0x000460                  ___addsf3
+                  0x000460                  ___addsf3x
+ .libmx           0x00062a        0x1be c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+                  0x00062a                  ___divsf3
+                  0x00062a                  ___divsf3x
+                  0x0007bc                  __sdivf
+ .libmx           0x0007e8        0x10c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+                  0x0007e8                  ___mulsf3
+                  0x0007e8                  ___mulsf3x
+ .libmx           0x0008f4         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+                  0x0008f4                  __dnrmpackf
+ .libmx           0x000948         0x5e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+                  0x000948                  __unpackdnrmf
+ .libmx           0x0009a6         0x34 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+                  0x0009a6                  __typef
+ .libmx           0x0009da         0x12 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+                  0x0009da                  __propnanf
+ .libmx           0x0009ec         0xa6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+                  0x0009ec                  __spackf
+ .libmx           0x000a92         0x66 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+                  0x000a92                  __unpackf
  .libm.fcompare
-                  0x000adc         0x36 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
-                  0x000adc                  __fcompare
+                  0x000af8         0x36 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+                  0x000af8                  __fcompare
  .libm.floatundisf
-                  0x000b12         0x5e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
-                  0x000b12                  ___floatundisf
- .libm.fpack      0x000b70         0x4c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
-                  0x000b70                  __fpack
+                  0x000b2e         0x5e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+                  0x000b2e                  ___floatundisf
+ .libm.fpack      0x000b8c         0x4c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+                  0x000b8c                  __fpack
  .libm.funpack2
-                  0x000bbc         0x10 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
-                  0x000bbc                  __funpack2
+                  0x000bd8         0x10 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+                  0x000bd8                  __funpack2
 
 usercode
  *(usercode)
@@ -523,101 +531,101 @@ __FUID0
  .comment           0x0268         0x58 build/default/production/ADC.o
  .comment           0x02c0         0x58 build/default/production/UART.o
 
-.debug_info         0x0000       0x6480
+.debug_info         0x0000       0x653b
  *(.debug_info)
- .debug_info        0x0000        0xd0c build/default/production/main.o
- .debug_info        0x0d0c        0xb0f build/default/production/ChipConfig.o
- .debug_info        0x181b        0xba7 build/default/production/IO.o
- .debug_info        0x23c2       0x11a7 build/default/production/timer.o
- .debug_info        0x3569        0x4a8 build/default/production/Robot.o
- .debug_info        0x3a11        0x353 build/default/production/Toolbox.o
- .debug_info        0x3d64        0x947 build/default/production/PWM.o
- .debug_info        0x46ab       0x1209 build/default/production/ADC.o
- .debug_info        0x58b4        0x8fa build/default/production/UART.o
- .debug_info        0x61ae         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_info        0x61d4         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_info        0x61fa         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_info        0x6220         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_info        0x6246         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_info        0x626c         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_info        0x6292         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_info        0x62b8         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_info        0x62de         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_info        0x6304         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_info        0x632a         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_info        0x6350         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_info        0x6376         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_info        0x639c         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_info        0x63c2         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_info        0x63e8         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_info        0x640e         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_info        0x6434         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_info        0x645a         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_info        0x0000        0xd52 build/default/production/main.o
+ .debug_info        0x0d52        0xb0f build/default/production/ChipConfig.o
+ .debug_info        0x1861        0xba7 build/default/production/IO.o
+ .debug_info        0x2408       0x11a7 build/default/production/timer.o
+ .debug_info        0x35af        0x4a8 build/default/production/Robot.o
+ .debug_info        0x3a57        0x353 build/default/production/Toolbox.o
+ .debug_info        0x3daa        0x947 build/default/production/PWM.o
+ .debug_info        0x46f1       0x1209 build/default/production/ADC.o
+ .debug_info        0x58fa        0x96f build/default/production/UART.o
+ .debug_info        0x6269         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_info        0x628f         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_info        0x62b5         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_info        0x62db         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_info        0x6301         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_info        0x6327         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_info        0x634d         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_info        0x6373         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_info        0x6399         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_info        0x63bf         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_info        0x63e5         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_info        0x640b         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_info        0x6431         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_info        0x6457         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_info        0x647d         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_info        0x64a3         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_info        0x64c9         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_info        0x64ef         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_info        0x6515         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
  *(.gnu.linkonce.wi.*)
 
-.debug_abbrev       0x0000        0xa2d
+.debug_abbrev       0x0000        0xa8e
  *(.debug_abbrev)
- .debug_abbrev      0x0000        0x164 build/default/production/main.o
- .debug_abbrev      0x0164         0xc7 build/default/production/ChipConfig.o
- .debug_abbrev      0x022b         0xdf build/default/production/IO.o
- .debug_abbrev      0x030a        0x16b build/default/production/timer.o
- .debug_abbrev      0x0475         0xe6 build/default/production/Robot.o
- .debug_abbrev      0x055b         0x7d build/default/production/Toolbox.o
- .debug_abbrev      0x05d8         0xc9 build/default/production/PWM.o
- .debug_abbrev      0x06a1        0x147 build/default/production/ADC.o
- .debug_abbrev      0x07e8         0xc9 build/default/production/UART.o
- .debug_abbrev      0x08b1         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_abbrev      0x08c5         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_abbrev      0x08d9         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_abbrev      0x08ed         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_abbrev      0x0901         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_abbrev      0x0915         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_abbrev      0x0929         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_abbrev      0x093d         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_abbrev      0x0951         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_abbrev      0x0965         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_abbrev      0x0979         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_abbrev      0x098d         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_abbrev      0x09a1         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_abbrev      0x09b5         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_abbrev      0x09c9         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_abbrev      0x09dd         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_abbrev      0x09f1         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_abbrev      0x0a05         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_abbrev      0x0a19         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_abbrev      0x0000        0x17e build/default/production/main.o
+ .debug_abbrev      0x017e         0xc7 build/default/production/ChipConfig.o
+ .debug_abbrev      0x0245         0xdf build/default/production/IO.o
+ .debug_abbrev      0x0324        0x16b build/default/production/timer.o
+ .debug_abbrev      0x048f         0xe6 build/default/production/Robot.o
+ .debug_abbrev      0x0575         0x7d build/default/production/Toolbox.o
+ .debug_abbrev      0x05f2         0xc9 build/default/production/PWM.o
+ .debug_abbrev      0x06bb        0x147 build/default/production/ADC.o
+ .debug_abbrev      0x0802        0x110 build/default/production/UART.o
+ .debug_abbrev      0x0912         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_abbrev      0x0926         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_abbrev      0x093a         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_abbrev      0x094e         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_abbrev      0x0962         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_abbrev      0x0976         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_abbrev      0x098a         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_abbrev      0x099e         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_abbrev      0x09b2         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_abbrev      0x09c6         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_abbrev      0x09da         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_abbrev      0x09ee         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_abbrev      0x0a02         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_abbrev      0x0a16         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_abbrev      0x0a2a         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_abbrev      0x0a3e         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_abbrev      0x0a52         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_abbrev      0x0a66         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_abbrev      0x0a7a         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
-.debug_line         0x0000       0x1803
+.debug_line         0x0000       0x182f
  *(.debug_line)
- .debug_line        0x0000        0x3fa build/default/production/main.o
- .debug_line        0x03fa        0x146 build/default/production/ChipConfig.o
- .debug_line        0x0540        0x13f build/default/production/IO.o
- .debug_line        0x067f        0x260 build/default/production/timer.o
- .debug_line        0x08df        0x1c8 build/default/production/Robot.o
- .debug_line        0x0aa7         0x84 build/default/production/Toolbox.o
- .debug_line        0x0b2b        0x11d build/default/production/PWM.o
- .debug_line        0x0c48        0x17d build/default/production/ADC.o
- .debug_line        0x0dc5        0x125 build/default/production/UART.o
- .debug_line        0x0eea         0x3a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_line        0x0f24         0x38 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_line        0x0f5c         0x59 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_line        0x0fb5         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_line        0x100b         0x3e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_line        0x1049         0x4d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_line        0x1096        0x145 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_line        0x11db        0x130 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_line        0x130b         0xcf c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_line        0x13da         0x75 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_line        0x144f         0x7d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_line        0x14cc         0x61 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_line        0x152d         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_line        0x1581         0x9b c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_line        0x161c         0x7c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_line        0x1698         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_line        0x16ee         0x73 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_line        0x1761         0x5d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_line        0x17be         0x45 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_line        0x0000        0x3fe build/default/production/main.o
+ .debug_line        0x03fe        0x146 build/default/production/ChipConfig.o
+ .debug_line        0x0544        0x13f build/default/production/IO.o
+ .debug_line        0x0683        0x260 build/default/production/timer.o
+ .debug_line        0x08e3        0x1c8 build/default/production/Robot.o
+ .debug_line        0x0aab         0x84 build/default/production/Toolbox.o
+ .debug_line        0x0b2f        0x11d build/default/production/PWM.o
+ .debug_line        0x0c4c        0x17d build/default/production/ADC.o
+ .debug_line        0x0dc9        0x14d build/default/production/UART.o
+ .debug_line        0x0f16         0x3a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_line        0x0f50         0x38 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_line        0x0f88         0x59 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_line        0x0fe1         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_line        0x1037         0x3e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_line        0x1075         0x4d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_line        0x10c2        0x145 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_line        0x1207        0x130 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_line        0x1337         0xcf c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_line        0x1406         0x75 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_line        0x147b         0x7d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_line        0x14f8         0x61 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_line        0x1559         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_line        0x15ad         0x9b c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_line        0x1648         0x7c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_line        0x16c4         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_line        0x171a         0x73 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_line        0x178d         0x5d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_line        0x17ea         0x45 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
-.debug_frame        0x0000        0x3fc
+.debug_frame        0x0000        0x416
  *(.debug_frame)
  .debug_frame       0x0000         0x6a build/default/production/main.o
  .debug_frame       0x006a         0x2e build/default/production/ChipConfig.o
@@ -627,7 +635,7 @@ __FUID0
  .debug_frame       0x023e         0xb0 build/default/production/Toolbox.o
  .debug_frame       0x02ee         0x2e build/default/production/PWM.o
  .debug_frame       0x031c         0xb2 build/default/production/ADC.o
- .debug_frame       0x03ce         0x2e build/default/production/UART.o
+ .debug_frame       0x03ce         0x48 build/default/production/UART.o
 
 .debug_str          0x0000        0x687
  *(.debug_str)
@@ -660,7 +668,7 @@ __FUID0
  .debug_str         0x05f0         0x4a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
  .debug_str         0x063a         0x4d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
-.debug_loc          0x0000        0x3e0
+.debug_loc          0x0000        0x400
  *(.debug_loc)
  .debug_loc         0x0000         0x60 build/default/production/main.o
  .debug_loc         0x0060         0x20 build/default/production/ChipConfig.o
@@ -670,7 +678,7 @@ __FUID0
  .debug_loc         0x0220         0xc0 build/default/production/Toolbox.o
  .debug_loc         0x02e0         0x20 build/default/production/PWM.o
  .debug_loc         0x0300         0xc0 build/default/production/ADC.o
- .debug_loc         0x03c0         0x20 build/default/production/UART.o
+ .debug_loc         0x03c0         0x40 build/default/production/UART.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -678,7 +686,7 @@ __FUID0
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_ranges       0x0000        0x140
+.debug_ranges       0x0000        0x148
  *(.debug_ranges)
  .debug_ranges      0x0000         0x20 build/default/production/main.o
  .debug_ranges      0x0020         0x10 build/default/production/ChipConfig.o
@@ -688,9 +696,9 @@ __FUID0
  .debug_ranges      0x00b0         0x38 build/default/production/Toolbox.o
  .debug_ranges      0x00e8         0x10 build/default/production/PWM.o
  .debug_ranges      0x00f8         0x38 build/default/production/ADC.o
- .debug_ranges      0x0130         0x10 build/default/production/UART.o
+ .debug_ranges      0x0130         0x18 build/default/production/UART.o
 
-.debug_aranges      0x0000        0x430
+.debug_aranges      0x0000        0x438
  *(.debug_aranges)
  .debug_aranges
                     0x0000         0x30 build/default/production/main.o
@@ -709,45 +717,45 @@ __FUID0
  .debug_aranges
                     0x0168         0x48 build/default/production/ADC.o
  .debug_aranges
-                    0x01b0         0x20 build/default/production/UART.o
+                    0x01b0         0x28 build/default/production/UART.o
  .debug_aranges
-                    0x01d0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+                    0x01d8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
  .debug_aranges
-                    0x01f0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+                    0x01f8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
  .debug_aranges
-                    0x0210         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+                    0x0218         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
  .debug_aranges
-                    0x0230         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+                    0x0238         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
  .debug_aranges
-                    0x0250         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+                    0x0258         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
  .debug_aranges
-                    0x0270         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+                    0x0278         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
  .debug_aranges
-                    0x0290         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+                    0x0298         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
  .debug_aranges
-                    0x02b0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+                    0x02b8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
  .debug_aranges
-                    0x02d0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+                    0x02d8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
  .debug_aranges
-                    0x02f0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+                    0x02f8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
  .debug_aranges
-                    0x0310         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+                    0x0318         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
  .debug_aranges
-                    0x0330         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+                    0x0338         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
  .debug_aranges
-                    0x0350         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+                    0x0358         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
  .debug_aranges
-                    0x0370         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+                    0x0378         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
  .debug_aranges
-                    0x0390         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+                    0x0398         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
  .debug_aranges
-                    0x03b0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+                    0x03b8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
  .debug_aranges
-                    0x03d0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+                    0x03d8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
  .debug_aranges
-                    0x03f0         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+                    0x03f8         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
  .debug_aranges
-                    0x0410         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+                    0x0418         0x20 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
                     0x0000                  WREG0 = 0x0
                     0x0000                  _WREG0 = 0x0
                     0x0002                  WREG1 = 0x2
@@ -3565,7 +3573,7 @@ LOAD default_isr
 LOAD data_init
 
 __c30_signature
-                    0x0000         0x84
+                    0x0000         0x8a
  __c30_signature
                     0x0000          0x6 build/default/production/main.o
  __c30_signature
@@ -3585,31 +3593,33 @@ __c30_signature
  __c30_signature
                     0x0030          0x6 build/default/production/UART.o
  __c30_signature
-                    0x0036          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt0_extendedep.o)
+                    0x0036          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(delay32.EPMeo)
  __c30_signature
-                    0x003c          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(data_init_extended.o)
+                    0x003c          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(crt0_extendedep.o)
  __c30_signature
-                    0x0042          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+                    0x0042          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(data_init_extended.o)
  __c30_signature
-                    0x0048          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+                    0x0048          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
  __c30_signature
-                    0x004e          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+                    0x004e          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
  __c30_signature
-                    0x0054          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+                    0x0054          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
  __c30_signature
-                    0x005a          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+                    0x005a          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
  __c30_signature
-                    0x0060          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+                    0x0060          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
  __c30_signature
-                    0x0066          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(errno.EP_o)
+                    0x0066          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
  __c30_signature
-                    0x006c          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+                    0x006c          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(errno.EP_o)
  __c30_signature
-                    0x0072          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+                    0x0072          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
  __c30_signature
-                    0x0078          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+                    0x0078          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
  __c30_signature
-                    0x007e          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+                    0x007e          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ __c30_signature
+                    0x0084          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
 .nbss               0x1000         0x1e
  .nbss              0x1000         0x1e build/default/production/main.o
@@ -3681,48 +3691,49 @@ __c30_signature
  .ivt._AD1Interrupt
                   0x00002e          0x2 build/default/production/ADC.o
 
-.const              0x8bcc         0x28 load address 0x000bcc  
- .const             0x8bcc         0x28 build/default/production/main.o
-                    0x8bcc                  _SENSOR_COS
-                    0x8be0                  _SENSOR_SIN
+.const              0x8be8         0x34 load address 0x000be8  
+ .const             0x8be8         0x34 build/default/production/main.o
+                    0x8bf4                  _SENSOR_COS
+                    0x8c08                  _SENSOR_SIN
 
-.text             0x000bf4       0x10a0
- .text            0x000bf4        0x7f4 build/default/production/main.o
-                  0x000bf4                  _main
-                  0x000e68                  _OperatingSystemLoop
-                  0x000f42                  _SetNextRobotStateInAutomaticMode
- .text            0x0013e8        0x338 build/default/production/timer.o
-                  0x0013e8                  _InitTimer1
-                  0x001400                  _InitTimer23
-                  0x001434                  _InitTimer4
-                  0x00144c                  _SetFreqTimer4
-                  0x0015b6                  _SetFreqTimer1
- .text            0x001720        0x228 build/default/production/Robot.o
-                  0x001720                  _PWMUpdateSpeed
-                  0x00191c                  _PWMSetSpeedConsigne
- .text            0x001948        0x13a build/default/production/Toolbox.o
-                  0x001948                  _Abs
-                  0x001972                  _Max
-                  0x0019a0                  _Min
-                  0x0019ce                  _LimitToInterval
-                  0x001a16                  _RadianToDegree
-                  0x001a4c                  _DegreeToRadian
- .text            0x001a82         0x9e build/default/production/ADC.o
-                  0x001a82                  _InitADC1
-                  0x001afc                  _ADC1StartConversionSequence
-                  0x001b06                  _ADCGetResult
-                  0x001b0e                  _ADCIsConversionFinished
-                  0x001b16                  _ADCClearConversionFinishedFlag
- .text            0x001b20         0x9c build/default/production/ChipConfig.o
-                  0x001b20                  _InitOscillator
- .text            0x001bbc         0x6e build/default/production/IO.o
-                  0x001bbc                  _InitIO
-                  0x001c02                  _LockIO
-                  0x001c16                  _UnlockIO
- .text            0x001c2a         0x38 build/default/production/PWM.o
-                  0x001c2a                  _InitPWM
- .text            0x001c62         0x32 build/default/production/UART.o
-                  0x001c62                  _InitUART
+.text             0x000c1c       0x10ea
+ .text            0x000c1c        0x800 build/default/production/main.o
+                  0x000c1c                  _main
+                  0x000e9c                  _OperatingSystemLoop
+                  0x000f76                  _SetNextRobotStateInAutomaticMode
+ .text            0x00141c        0x338 build/default/production/timer.o
+                  0x00141c                  _InitTimer1
+                  0x001434                  _InitTimer23
+                  0x001468                  _InitTimer4
+                  0x001480                  _SetFreqTimer4
+                  0x0015ea                  _SetFreqTimer1
+ .text            0x001754        0x228 build/default/production/Robot.o
+                  0x001754                  _PWMUpdateSpeed
+                  0x001950                  _PWMSetSpeedConsigne
+ .text            0x00197c        0x13a build/default/production/Toolbox.o
+                  0x00197c                  _Abs
+                  0x0019a6                  _Max
+                  0x0019d4                  _Min
+                  0x001a02                  _LimitToInterval
+                  0x001a4a                  _RadianToDegree
+                  0x001a80                  _DegreeToRadian
+ .text            0x001ab6         0x9e build/default/production/ADC.o
+                  0x001ab6                  _InitADC1
+                  0x001b30                  _ADC1StartConversionSequence
+                  0x001b3a                  _ADCGetResult
+                  0x001b42                  _ADCIsConversionFinished
+                  0x001b4a                  _ADCClearConversionFinishedFlag
+ .text            0x001b54         0x9c build/default/production/ChipConfig.o
+                  0x001b54                  _InitOscillator
+ .text            0x001bf0         0x72 build/default/production/UART.o
+                  0x001bf0                  _InitUART
+                  0x001c22                  _SendMessageDirect
+ .text            0x001c62         0x6c build/default/production/IO.o
+                  0x001c62                  _InitIO
+                  0x001ca6                  _LockIO
+                  0x001cba                  _UnlockIO
+ .text            0x001cce         0x38 build/default/production/PWM.o
+                  0x001cce                  _InitPWM
 
-.dinit            0x001c94         0x32
- .dinit           0x001c94         0x32 data_init
+.dinit            0x001d06         0x32
+ .dinit           0x001d06         0x32 data_init

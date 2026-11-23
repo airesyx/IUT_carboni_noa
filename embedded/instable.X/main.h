@@ -39,6 +39,8 @@
 #define STATE_TRY_EXIT 12
 #define STATE_TRY_EXIT_ONGOING 13
 
+
+
 void OperatingSystemLoop(void);
 void SetNextRobotStateInAutomaticMode(void);
 
