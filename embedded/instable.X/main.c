@@ -49,10 +49,10 @@ int main (void){
 // Boucle Principale
     while(1)
     {
-        
+    /*
     SendMessageDirect((unsigned char*) "123 Soleil", 10);
     __delay32(40000000);
-
+    */
         if(robotState.active){
             if(timestamp >= 60000 || BT2){
                 robotState.active = 0;
@@ -247,6 +247,7 @@ void SetNextRobotStateInAutomaticMode(void){
     LED_VERTE_1 = -vectorX >= 20;
 #endif
     */
+    
     LED_BLANCHE_2 = stateRobot == STATE_TRY_EXIT || stateRobot == STATE_TRY_EXIT_ONGOING;
     LED_BLEUE_2 = stateRobot == STATE_FIND_EXIT || stateRobot == STATE_FIND_EXIT_ONGOING;
     LED_ORANGE_2 = stateRobot == STATE_EVADE || stateRobot == STATE_EVADE_ONGOING;
