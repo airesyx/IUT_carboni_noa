@@ -57,9 +57,11 @@ void InitTimer4(void){
     T4CONbits.TON = 1;
 }
 unsigned long timestamp = 0;
+unsigned long tick = 0;
 void __attribute__((interrupt, no_auto_psv)) _T4Interrupt(void){
     IFS1bits.T4IF = 0;
     timestamp += 1;
+    tick += 1;
     if(robotState.active){
         OperatingSystemLoop();
     }

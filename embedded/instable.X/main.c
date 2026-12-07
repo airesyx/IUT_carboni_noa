@@ -49,10 +49,13 @@ int main (void){
 // Boucle Principale
     while(1)
     {
-    /*
-    SendMessageDirect((unsigned char*) "123 Soleil", 10);
-    __delay32(40000000);
-    */
+        static unsigned long lastMesssageTick = 0;
+        if(tick - lastMesssageTick >= 1000){
+            unsigned char message[10] = "blob";
+            SendMessage(&message, 4);
+            lastMesssageTick = tick;
+        }
+        
         if(robotState.active){
             if(timestamp >= 60000 || BT2){
                 robotState.active = 0;

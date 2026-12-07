@@ -12,8 +12,15 @@
 extern "C" {
 #endif
 
-
-
+#define CBTX2_BUFFER_SIZE 128
+    
+void SendMessage(unsigned char* message, int length);
+void CB_TX2_Add(unsigned char value);
+unsigned char CB_TX2_Get(void);
+void SendOne();
+unsigned char CB_TX2_IsTranmitting(void);
+int CB_TX2_GetRemainingSize(void);
+int CB_TX2_GetDataSize(void);
 
 #ifdef	__cplusplus
 }
