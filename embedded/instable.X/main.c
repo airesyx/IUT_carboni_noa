@@ -49,12 +49,13 @@ int main (void){
 // Boucle Principale
     while(1)
     {
+        /*
         static unsigned long lastMesssageTick = 0;
-        if(tick - lastMesssageTick >= 1000){
-            unsigned char message[10] = "blob";
+        if((tick - lastMesssageTick) >= 1000){
+            unsigned char message[4] = "blob";
             SendMessage(&message, 4);
             lastMesssageTick = tick;
-        }
+        }*/
         
         if(robotState.active){
             if(timestamp >= 60000 || BT2){

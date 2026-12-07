@@ -131,11 +131,11 @@ section                    address   length (PC units)   length (bytes) (dec)
 -------                    -------   -----------------   --------------------
 .text                        0x200               0xa3a           0xf57  (3927)
 .const                       0xc3a                0x28            0x3c  (60)
-.text                        0xc62              0x11ac          0x1a82  (6786)
-.dinit                      0x1e0e                0x3e            0x5d  (93)
-.text                       0x1e4c                0x38            0x54  (84)
+.text                        0xc62              0x1170          0x1a28  (6696)
+.dinit                      0x1dd2                0x3e            0x5d  (93)
+.text                       0x1e10                0x38            0x54  (84)
 
-                   Total "program" memory used (bytes):         0x2ac6  (10950) 2%
+                   Total "program" memory used (bytes):         0x2a6c  (10860) 2%
 
 
 Auxflash Memory  [Origin = 0x7fc000, Length = 0x3ffa]
@@ -150,12 +150,12 @@ section                    address   length (PC units)   length (bytes) (dec)
 
 section                    address      alignment gaps    total length  (dec)
 -------                    -------      --------------    -------------------
-.nbss                       0x1000                   0            0x2a  (42)
-.ndata                      0x102a                   0             0x8  (8)
-.nbss                       0x1032                   0             0xa  (10)
-.bss                        0x103c                   0            0xb2  (178)
+.nbss                       0x1000                   0            0x26  (38)
+.ndata                      0x1026                   0             0x8  (8)
+.nbss                       0x102e                   0             0xa  (10)
+.bss                        0x1038                   0            0xb2  (178)
 
-                      Total "data" memory used (bytes):           0xee  (238) <1%
+                      Total "data" memory used (bytes):           0xea  (234) <1%
 
 
 Dynamic Memory Usage
@@ -163,9 +163,9 @@ Dynamic Memory Usage
 region                     address                      maximum length  (dec)
 ------                     -------                      ---------------------
 heap                             0                                   0  (0)
-stack                       0x10ee                              0x6f12  (28434)
+stack                       0x10ea                              0x6f16  (28438)
 
-                        Maximum dynamic memory (bytes):         0x6f12  (28434)
+                        Maximum dynamic memory (bytes):         0x6f16  (28438)
 
 
 Interrupt Handlers:
@@ -187,35 +187,35 @@ External Symbols in Data Memory (by address):
                     0x100a                  _nextStateRobot
                     0x100c                  _vectorX
                     0x1010                  _vectorY
-                    0x1022                  _timestamp
-                    0x1026                  _tick
-                    0x102a                  _acceleration
-                    0x102e                  _talon
-                    0x1032                  _cbTx2Head
-                    0x1034                  _cbTx2Tail
-                    0x1036                  _isTransmitting
-                    0x1038                  _ADCResultIndex
-                    0x1039                  _ADCConversionFinishedFlag
-                    0x103c                  _cbTx2Buffer
-                    0x10bc                  _robotState
+                    0x101e                  _timestamp
+                    0x1022                  _tick
+                    0x1026                  _acceleration
+                    0x102a                  _talon
+                    0x102e                  _cbTx2Head
+                    0x1030                  _cbTx2Tail
+                    0x1032                  _isTransmitting
+                    0x1034                  _ADCResultIndex
+                    0x1035                  _ADCConversionFinishedFlag
+                    0x1038                  _cbTx2Buffer
+                    0x10b8                  _robotState
 
 External Symbols in Data Memory (by name):
 
-                    0x1039                  _ADCConversionFinishedFlag
-                    0x1038                  _ADCResultIndex
-                    0x102a                  _acceleration
-                    0x103c                  _cbTx2Buffer
-                    0x1032                  _cbTx2Head
-                    0x1034                  _cbTx2Tail
-                    0x1036                  _isTransmitting
+                    0x1035                  _ADCConversionFinishedFlag
+                    0x1034                  _ADCResultIndex
+                    0x1026                  _acceleration
+                    0x1038                  _cbTx2Buffer
+                    0x102e                  _cbTx2Head
+                    0x1030                  _cbTx2Tail
+                    0x1032                  _isTransmitting
                     0x1002                  _leftMotorSpeed
                     0x100a                  _nextStateRobot
                     0x1006                  _rightMotorSpeed
-                    0x10bc                  _robotState
+                    0x10b8                  _robotState
                     0x1000                  _stateRobot
-                    0x102e                  _talon
-                    0x1026                  _tick
-                    0x1022                  _timestamp
+                    0x102a                  _talon
+                    0x1022                  _tick
+                    0x101e                  _timestamp
                     0x100c                  _vectorX
                     0x1010                  _vectorY
 
@@ -263,80 +263,80 @@ External Symbols in Program Memory (by address):
                   0x000c3a                  _SENSOR_COS
                   0x000c4e                  _SENSOR_SIN
                   0x000c62                  _main
-                  0x000f12                  _OperatingSystemLoop
-                  0x000fec                  _SetNextRobotStateInAutomaticMode
-                  0x001492                  _InitTimer1
-                  0x0014aa                  _InitTimer23
-                  0x0014de                  _InitTimer4
-                  0x0014f6                  _SetFreqTimer4
-                  0x001660                  _SetFreqTimer1
-                  0x0017ca                  _PWMUpdateSpeed
-                  0x0019c6                  _PWMSetSpeedConsigne
-                  0x0019f2                  _Abs
-                  0x001a1c                  _Max
-                  0x001a4a                  _Min
-                  0x001a78                  _LimitToInterval
-                  0x001ac0                  _RadianToDegree
-                  0x001af6                  _DegreeToRadian
-                  0x001b2c                  _SendMessage
-                  0x001b6a                  _CB_TX2_Add
-                  0x001b8e                  _CB_TX2_Get
-                  0x001ba4                  _SendOne
-                  0x001bb8                  _CB_TX2_IsTranmitting
-                  0x001bc0                  _CB_TX2_GetDataSize
-                  0x001be4                  _CB_TX2_GetRemainingSize
-                  0x001bf6                  _InitADC1
-                  0x001c70                  _ADC1StartConversionSequence
-                  0x001c7a                  _ADCGetResult
-                  0x001c82                  _ADCIsConversionFinished
-                  0x001c8a                  _ADCClearConversionFinishedFlag
-                  0x001c94                  _InitOscillator
-                  0x001d30                  _InitUART
-                  0x001d62                  _SendMessageDirect
-                  0x001da2                  _InitIO
-                  0x001de6                  _LockIO
-                  0x001dfa                  _UnlockIO
-                  0x001e4c                  _InitPWM
+                  0x000ed6                  _OperatingSystemLoop
+                  0x000fb0                  _SetNextRobotStateInAutomaticMode
+                  0x001456                  _InitTimer1
+                  0x00146e                  _InitTimer23
+                  0x0014a2                  _InitTimer4
+                  0x0014ba                  _SetFreqTimer4
+                  0x001624                  _SetFreqTimer1
+                  0x00178e                  _PWMUpdateSpeed
+                  0x00198a                  _PWMSetSpeedConsigne
+                  0x0019b6                  _Abs
+                  0x0019e0                  _Max
+                  0x001a0e                  _Min
+                  0x001a3c                  _LimitToInterval
+                  0x001a84                  _RadianToDegree
+                  0x001aba                  _DegreeToRadian
+                  0x001af0                  _SendMessage
+                  0x001b2e                  _CB_TX2_Add
+                  0x001b52                  _CB_TX2_Get
+                  0x001b68                  _SendOne
+                  0x001b7c                  _CB_TX2_IsTranmitting
+                  0x001b84                  _CB_TX2_GetDataSize
+                  0x001ba8                  _CB_TX2_GetRemainingSize
+                  0x001bba                  _InitADC1
+                  0x001c34                  _ADC1StartConversionSequence
+                  0x001c3e                  _ADCGetResult
+                  0x001c46                  _ADCIsConversionFinished
+                  0x001c4e                  _ADCClearConversionFinishedFlag
+                  0x001c58                  _InitOscillator
+                  0x001cf4                  _InitUART
+                  0x001d26                  _SendMessageDirect
+                  0x001d66                  _InitIO
+                  0x001daa                  _LockIO
+                  0x001dbe                  _UnlockIO
+                  0x001e10                  _InitPWM
                   0xf80004                  __FGS.sec
 
 External Symbols in Program Memory (by name):
 
-                  0x001c70                  _ADC1StartConversionSequence
-                  0x001c8a                  _ADCClearConversionFinishedFlag
-                  0x001c7a                  _ADCGetResult
-                  0x001c82                  _ADCIsConversionFinished
-                  0x0019f2                  _Abs
-                  0x001b6a                  _CB_TX2_Add
-                  0x001b8e                  _CB_TX2_Get
-                  0x001bc0                  _CB_TX2_GetDataSize
-                  0x001be4                  _CB_TX2_GetRemainingSize
-                  0x001bb8                  _CB_TX2_IsTranmitting
-                  0x001af6                  _DegreeToRadian
-                  0x001bf6                  _InitADC1
-                  0x001da2                  _InitIO
-                  0x001c94                  _InitOscillator
-                  0x001e4c                  _InitPWM
-                  0x001492                  _InitTimer1
-                  0x0014aa                  _InitTimer23
-                  0x0014de                  _InitTimer4
-                  0x001d30                  _InitUART
-                  0x001a78                  _LimitToInterval
-                  0x001de6                  _LockIO
-                  0x001a1c                  _Max
-                  0x001a4a                  _Min
-                  0x000f12                  _OperatingSystemLoop
-                  0x0019c6                  _PWMSetSpeedConsigne
-                  0x0017ca                  _PWMUpdateSpeed
-                  0x001ac0                  _RadianToDegree
+                  0x001c34                  _ADC1StartConversionSequence
+                  0x001c4e                  _ADCClearConversionFinishedFlag
+                  0x001c3e                  _ADCGetResult
+                  0x001c46                  _ADCIsConversionFinished
+                  0x0019b6                  _Abs
+                  0x001b2e                  _CB_TX2_Add
+                  0x001b52                  _CB_TX2_Get
+                  0x001b84                  _CB_TX2_GetDataSize
+                  0x001ba8                  _CB_TX2_GetRemainingSize
+                  0x001b7c                  _CB_TX2_IsTranmitting
+                  0x001aba                  _DegreeToRadian
+                  0x001bba                  _InitADC1
+                  0x001d66                  _InitIO
+                  0x001c58                  _InitOscillator
+                  0x001e10                  _InitPWM
+                  0x001456                  _InitTimer1
+                  0x00146e                  _InitTimer23
+                  0x0014a2                  _InitTimer4
+                  0x001cf4                  _InitUART
+                  0x001a3c                  _LimitToInterval
+                  0x001daa                  _LockIO
+                  0x0019e0                  _Max
+                  0x001a0e                  _Min
+                  0x000ed6                  _OperatingSystemLoop
+                  0x00198a                  _PWMSetSpeedConsigne
+                  0x00178e                  _PWMUpdateSpeed
+                  0x001a84                  _RadianToDegree
                   0x000c3a                  _SENSOR_COS
                   0x000c4e                  _SENSOR_SIN
-                  0x001b2c                  _SendMessage
-                  0x001d62                  _SendMessageDirect
-                  0x001ba4                  _SendOne
-                  0x001660                  _SetFreqTimer1
-                  0x0014f6                  _SetFreqTimer4
-                  0x000fec                  _SetNextRobotStateInAutomaticMode
-                  0x001dfa                  _UnlockIO
+                  0x001af0                  _SendMessage
+                  0x001d26                  _SendMessageDirect
+                  0x001b68                  _SendOne
+                  0x001624                  _SetFreqTimer1
+                  0x0014ba                  _SetFreqTimer4
+                  0x000fb0                  _SetNextRobotStateInAutomaticMode
+                  0x001dbe                  _UnlockIO
                   0x000364                  __AD1Interrupt
                   0x0003ec                  __DefaultInterrupt
                   0xf80004                  __FGS.sec
@@ -563,102 +563,102 @@ __FUID0
  .comment           0x02c0         0x58 build/default/production/UART.o
  .comment           0x0318         0x58 build/default/production/CB_TX2.o
 
-.debug_info         0x0000       0x6bad
+.debug_info         0x0000       0x6b2c
  *(.debug_info)
- .debug_info        0x0000        0xd8d build/default/production/main.o
- .debug_info        0x0d8d        0xb0f build/default/production/ChipConfig.o
- .debug_info        0x189c        0xba7 build/default/production/IO.o
- .debug_info        0x2443       0x11c4 build/default/production/timer.o
- .debug_info        0x3607        0x4a8 build/default/production/Robot.o
- .debug_info        0x3aaf        0x353 build/default/production/Toolbox.o
- .debug_info        0x3e02        0x947 build/default/production/PWM.o
- .debug_info        0x4749       0x1209 build/default/production/ADC.o
- .debug_info        0x5952        0x9a4 build/default/production/UART.o
- .debug_info        0x62f6        0x5e5 build/default/production/CB_TX2.o
- .debug_info        0x68db         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_info        0x6901         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_info        0x6927         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_info        0x694d         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_info        0x6973         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_info        0x6999         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_info        0x69bf         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_info        0x69e5         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_info        0x6a0b         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_info        0x6a31         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_info        0x6a57         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_info        0x6a7d         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_info        0x6aa3         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_info        0x6ac9         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_info        0x6aef         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_info        0x6b15         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_info        0x6b3b         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_info        0x6b61         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_info        0x6b87         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_info        0x0000        0xd0c build/default/production/main.o
+ .debug_info        0x0d0c        0xb0f build/default/production/ChipConfig.o
+ .debug_info        0x181b        0xba7 build/default/production/IO.o
+ .debug_info        0x23c2       0x11c4 build/default/production/timer.o
+ .debug_info        0x3586        0x4a8 build/default/production/Robot.o
+ .debug_info        0x3a2e        0x353 build/default/production/Toolbox.o
+ .debug_info        0x3d81        0x947 build/default/production/PWM.o
+ .debug_info        0x46c8       0x1209 build/default/production/ADC.o
+ .debug_info        0x58d1        0x9a4 build/default/production/UART.o
+ .debug_info        0x6275        0x5e5 build/default/production/CB_TX2.o
+ .debug_info        0x685a         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_info        0x6880         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_info        0x68a6         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_info        0x68cc         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_info        0x68f2         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_info        0x6918         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_info        0x693e         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_info        0x6964         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_info        0x698a         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_info        0x69b0         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_info        0x69d6         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_info        0x69fc         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_info        0x6a22         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_info        0x6a48         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_info        0x6a6e         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_info        0x6a94         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_info        0x6aba         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_info        0x6ae0         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_info        0x6b06         0x26 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
  *(.gnu.linkonce.wi.*)
 
-.debug_abbrev       0x0000        0xc37
+.debug_abbrev       0x0000        0xc14
  *(.debug_abbrev)
- .debug_abbrev      0x0000        0x187 build/default/production/main.o
- .debug_abbrev      0x0187         0xc7 build/default/production/ChipConfig.o
- .debug_abbrev      0x024e         0xdf build/default/production/IO.o
- .debug_abbrev      0x032d        0x16b build/default/production/timer.o
- .debug_abbrev      0x0498         0xe6 build/default/production/Robot.o
- .debug_abbrev      0x057e         0x7d build/default/production/Toolbox.o
- .debug_abbrev      0x05fb         0xc9 build/default/production/PWM.o
- .debug_abbrev      0x06c4        0x147 build/default/production/ADC.o
- .debug_abbrev      0x080b        0x110 build/default/production/UART.o
- .debug_abbrev      0x091b        0x1a0 build/default/production/CB_TX2.o
- .debug_abbrev      0x0abb         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_abbrev      0x0acf         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_abbrev      0x0ae3         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_abbrev      0x0af7         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_abbrev      0x0b0b         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_abbrev      0x0b1f         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_abbrev      0x0b33         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_abbrev      0x0b47         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_abbrev      0x0b5b         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_abbrev      0x0b6f         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_abbrev      0x0b83         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_abbrev      0x0b97         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_abbrev      0x0bab         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_abbrev      0x0bbf         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_abbrev      0x0bd3         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_abbrev      0x0be7         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_abbrev      0x0bfb         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_abbrev      0x0c0f         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_abbrev      0x0c23         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_abbrev      0x0000        0x164 build/default/production/main.o
+ .debug_abbrev      0x0164         0xc7 build/default/production/ChipConfig.o
+ .debug_abbrev      0x022b         0xdf build/default/production/IO.o
+ .debug_abbrev      0x030a        0x16b build/default/production/timer.o
+ .debug_abbrev      0x0475         0xe6 build/default/production/Robot.o
+ .debug_abbrev      0x055b         0x7d build/default/production/Toolbox.o
+ .debug_abbrev      0x05d8         0xc9 build/default/production/PWM.o
+ .debug_abbrev      0x06a1        0x147 build/default/production/ADC.o
+ .debug_abbrev      0x07e8        0x110 build/default/production/UART.o
+ .debug_abbrev      0x08f8        0x1a0 build/default/production/CB_TX2.o
+ .debug_abbrev      0x0a98         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_abbrev      0x0aac         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_abbrev      0x0ac0         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_abbrev      0x0ad4         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_abbrev      0x0ae8         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_abbrev      0x0afc         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_abbrev      0x0b10         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_abbrev      0x0b24         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_abbrev      0x0b38         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_abbrev      0x0b4c         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_abbrev      0x0b60         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_abbrev      0x0b74         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_abbrev      0x0b88         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_abbrev      0x0b9c         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_abbrev      0x0bb0         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_abbrev      0x0bc4         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_abbrev      0x0bd8         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_abbrev      0x0bec         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_abbrev      0x0c00         0x14 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
-.debug_line         0x0000       0x1a2e
+.debug_line         0x0000       0x1a23
  *(.debug_line)
- .debug_line        0x0000        0x407 build/default/production/main.o
- .debug_line        0x0407        0x146 build/default/production/ChipConfig.o
- .debug_line        0x054d        0x13f build/default/production/IO.o
- .debug_line        0x068c        0x263 build/default/production/timer.o
- .debug_line        0x08ef        0x1c8 build/default/production/Robot.o
- .debug_line        0x0ab7         0x84 build/default/production/Toolbox.o
- .debug_line        0x0b3b        0x11d build/default/production/PWM.o
- .debug_line        0x0c58        0x17d build/default/production/ADC.o
- .debug_line        0x0dd5        0x182 build/default/production/UART.o
- .debug_line        0x0f57        0x1be build/default/production/CB_TX2.o
- .debug_line        0x1115         0x3a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
- .debug_line        0x114f         0x38 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
- .debug_line        0x1187         0x59 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
- .debug_line        0x11e0         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
- .debug_line        0x1236         0x3e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
- .debug_line        0x1274         0x4d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
- .debug_line        0x12c1        0x145 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
- .debug_line        0x1406        0x130 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
- .debug_line        0x1536         0xcf c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
- .debug_line        0x1605         0x75 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
- .debug_line        0x167a         0x7d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
- .debug_line        0x16f7         0x61 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
- .debug_line        0x1758         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
- .debug_line        0x17ac         0x9b c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
- .debug_line        0x1847         0x7c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
- .debug_line        0x18c3         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
- .debug_line        0x1919         0x73 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
- .debug_line        0x198c         0x5d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
- .debug_line        0x19e9         0x45 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
+ .debug_line        0x0000        0x3fc build/default/production/main.o
+ .debug_line        0x03fc        0x146 build/default/production/ChipConfig.o
+ .debug_line        0x0542        0x13f build/default/production/IO.o
+ .debug_line        0x0681        0x263 build/default/production/timer.o
+ .debug_line        0x08e4        0x1c8 build/default/production/Robot.o
+ .debug_line        0x0aac         0x84 build/default/production/Toolbox.o
+ .debug_line        0x0b30        0x11d build/default/production/PWM.o
+ .debug_line        0x0c4d        0x17d build/default/production/ADC.o
+ .debug_line        0x0dca        0x182 build/default/production/UART.o
+ .debug_line        0x0f4c        0x1be build/default/production/CB_TX2.o
+ .debug_line        0x110a         0x3a c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(feqltle.EP_o)
+ .debug_line        0x1144         0x38 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fgtge.EP_o)
+ .debug_line        0x117c         0x59 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixsfsi.EP_o)
+ .debug_line        0x11d5         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fixunssfsi.EP_o)
+ .debug_line        0x122b         0x3e c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatunsisf.EP_o)
+ .debug_line        0x1269         0x4d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack.EP_o)
+ .debug_line        0x12b6        0x145 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(addsf3x.EP_o)
+ .debug_line        0x13fb        0x130 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(divsf3x.EP_o)
+ .debug_line        0x152b         0xcf c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(mulsf3x.EP_o)
+ .debug_line        0x15fa         0x75 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(dnrmpackfx.EP_o)
+ .debug_line        0x166f         0x7d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackdnrmfx.EP_o)
+ .debug_line        0x16ec         0x61 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(typefx.EP_o)
+ .debug_line        0x174d         0x54 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(propnanfx.EP_o)
+ .debug_line        0x17a1         0x9b c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(spackfx.EP_o)
+ .debug_line        0x183c         0x7c c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(unpackfx.EP_o)
+ .debug_line        0x18b8         0x56 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fcompare.EP_o)
+ .debug_line        0x190e         0x73 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(floatundisf.EP_o)
+ .debug_line        0x1981         0x5d c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(fpack.EP_o)
+ .debug_line        0x19de         0x45 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
 .debug_frame        0x0000        0x51e
  *(.debug_frame)
@@ -3662,40 +3662,40 @@ __c30_signature
  __c30_signature
                     0x0084          0x6 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(funpack2.EP_o)
 
-.nbss               0x1000         0x2a
- .nbss              0x1000         0x22 build/default/production/main.o
+.nbss               0x1000         0x26
+ .nbss              0x1000         0x1e build/default/production/main.o
                     0x1000                  _stateRobot
                     0x1002                  _leftMotorSpeed
                     0x1006                  _rightMotorSpeed
                     0x100a                  _nextStateRobot
                     0x100c                  _vectorX
                     0x1010                  _vectorY
- .nbss              0x1022          0x8 build/default/production/timer.o
-                    0x1022                  _timestamp
-                    0x1026                  _tick
+ .nbss              0x101e          0x8 build/default/production/timer.o
+                    0x101e                  _timestamp
+                    0x1022                  _tick
 
-.ndata              0x102a          0x8
- .ndata             0x102a          0x8 build/default/production/Robot.o
-                    0x102a                  _acceleration
-                    0x102e                  _talon
+.ndata              0x1026          0x8
+ .ndata             0x1026          0x8 build/default/production/Robot.o
+                    0x1026                  _acceleration
+                    0x102a                  _talon
 
-.nbss               0x1032          0xa
- .nbss              0x1032          0x6 build/default/production/CB_TX2.o
-                    0x1032                  _cbTx2Head
-                    0x1034                  _cbTx2Tail
-                    0x1036                  _isTransmitting
- .nbss              0x1038          0x2 build/default/production/ADC.o
-                    0x1038                  _ADCResultIndex
-                    0x1039                  _ADCConversionFinishedFlag
- .nbss              0x103a          0x2 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(errno.EP_o)
-                    0x103a                  _errno
+.nbss               0x102e          0xa
+ .nbss              0x102e          0x6 build/default/production/CB_TX2.o
+                    0x102e                  _cbTx2Head
+                    0x1030                  _cbTx2Tail
+                    0x1032                  _isTransmitting
+ .nbss              0x1034          0x2 build/default/production/ADC.o
+                    0x1034                  _ADCResultIndex
+                    0x1035                  _ADCConversionFinishedFlag
+ .nbss              0x1036          0x2 c:/program files/microchip/xc-dsc/v3.21/bin/bin/../../lib\libc99-pic30-elf.a(errno.EP_o)
+                    0x1036                  _errno
 
-.bss                0x103c         0xb2
- .bss               0x103c         0x80 build/default/production/CB_TX2.o
-                    0x103c                  _cbTx2Buffer
- .bss               0x10bc         0x28 build/default/production/Robot.o
-                    0x10bc                  _robotState
- .bss               0x10e4          0xa build/default/production/ADC.o
+.bss                0x1038         0xb2
+ .bss               0x1038         0x80 build/default/production/CB_TX2.o
+                    0x1038                  _cbTx2Buffer
+ .bss               0x10b8         0x28 build/default/production/Robot.o
+                    0x10b8                  _robotState
+ .bss               0x10e0          0xa build/default/production/ADC.o
 
 .config_APLK      0xf80010          0x2
  .config_APLK     0xf80010          0x2 build/default/production/ChipConfig.o
@@ -3754,54 +3754,54 @@ __c30_signature
                     0x8c3a                  _SENSOR_COS
                     0x8c4e                  _SENSOR_SIN
 
-.text             0x000c62       0x11ac
- .text            0x000c62        0x830 build/default/production/main.o
+.text             0x000c62       0x1170
+ .text            0x000c62        0x7f4 build/default/production/main.o
                   0x000c62                  _main
-                  0x000f12                  _OperatingSystemLoop
-                  0x000fec                  _SetNextRobotStateInAutomaticMode
- .text            0x001492        0x338 build/default/production/timer.o
-                  0x001492                  _InitTimer1
-                  0x0014aa                  _InitTimer23
-                  0x0014de                  _InitTimer4
-                  0x0014f6                  _SetFreqTimer4
-                  0x001660                  _SetFreqTimer1
- .text            0x0017ca        0x228 build/default/production/Robot.o
-                  0x0017ca                  _PWMUpdateSpeed
-                  0x0019c6                  _PWMSetSpeedConsigne
- .text            0x0019f2        0x13a build/default/production/Toolbox.o
-                  0x0019f2                  _Abs
-                  0x001a1c                  _Max
-                  0x001a4a                  _Min
-                  0x001a78                  _LimitToInterval
-                  0x001ac0                  _RadianToDegree
-                  0x001af6                  _DegreeToRadian
- .text            0x001b2c         0xca build/default/production/CB_TX2.o
-                  0x001b2c                  _SendMessage
-                  0x001b6a                  _CB_TX2_Add
-                  0x001b8e                  _CB_TX2_Get
-                  0x001ba4                  _SendOne
-                  0x001bb8                  _CB_TX2_IsTranmitting
-                  0x001bc0                  _CB_TX2_GetDataSize
-                  0x001be4                  _CB_TX2_GetRemainingSize
- .text            0x001bf6         0x9e build/default/production/ADC.o
-                  0x001bf6                  _InitADC1
-                  0x001c70                  _ADC1StartConversionSequence
-                  0x001c7a                  _ADCGetResult
-                  0x001c82                  _ADCIsConversionFinished
-                  0x001c8a                  _ADCClearConversionFinishedFlag
- .text            0x001c94         0x9c build/default/production/ChipConfig.o
-                  0x001c94                  _InitOscillator
- .text            0x001d30         0x72 build/default/production/UART.o
-                  0x001d30                  _InitUART
-                  0x001d62                  _SendMessageDirect
- .text            0x001da2         0x6c build/default/production/IO.o
-                  0x001da2                  _InitIO
-                  0x001de6                  _LockIO
-                  0x001dfa                  _UnlockIO
+                  0x000ed6                  _OperatingSystemLoop
+                  0x000fb0                  _SetNextRobotStateInAutomaticMode
+ .text            0x001456        0x338 build/default/production/timer.o
+                  0x001456                  _InitTimer1
+                  0x00146e                  _InitTimer23
+                  0x0014a2                  _InitTimer4
+                  0x0014ba                  _SetFreqTimer4
+                  0x001624                  _SetFreqTimer1
+ .text            0x00178e        0x228 build/default/production/Robot.o
+                  0x00178e                  _PWMUpdateSpeed
+                  0x00198a                  _PWMSetSpeedConsigne
+ .text            0x0019b6        0x13a build/default/production/Toolbox.o
+                  0x0019b6                  _Abs
+                  0x0019e0                  _Max
+                  0x001a0e                  _Min
+                  0x001a3c                  _LimitToInterval
+                  0x001a84                  _RadianToDegree
+                  0x001aba                  _DegreeToRadian
+ .text            0x001af0         0xca build/default/production/CB_TX2.o
+                  0x001af0                  _SendMessage
+                  0x001b2e                  _CB_TX2_Add
+                  0x001b52                  _CB_TX2_Get
+                  0x001b68                  _SendOne
+                  0x001b7c                  _CB_TX2_IsTranmitting
+                  0x001b84                  _CB_TX2_GetDataSize
+                  0x001ba8                  _CB_TX2_GetRemainingSize
+ .text            0x001bba         0x9e build/default/production/ADC.o
+                  0x001bba                  _InitADC1
+                  0x001c34                  _ADC1StartConversionSequence
+                  0x001c3e                  _ADCGetResult
+                  0x001c46                  _ADCIsConversionFinished
+                  0x001c4e                  _ADCClearConversionFinishedFlag
+ .text            0x001c58         0x9c build/default/production/ChipConfig.o
+                  0x001c58                  _InitOscillator
+ .text            0x001cf4         0x72 build/default/production/UART.o
+                  0x001cf4                  _InitUART
+                  0x001d26                  _SendMessageDirect
+ .text            0x001d66         0x6c build/default/production/IO.o
+                  0x001d66                  _InitIO
+                  0x001daa                  _LockIO
+                  0x001dbe                  _UnlockIO
 
-.dinit            0x001e0e         0x3e
- .dinit           0x001e0e         0x3e data_init
+.dinit            0x001dd2         0x3e
+ .dinit           0x001dd2         0x3e data_init
 
-.text             0x001e4c         0x38
- .text            0x001e4c         0x38 build/default/production/PWM.o
-                  0x001e4c                  _InitPWM
+.text             0x001e10         0x38
+ .text            0x001e10         0x38 build/default/production/PWM.o
+                  0x001e10                  _InitPWM
