@@ -46,7 +46,7 @@ void InitIO()
     UnlockIO(); // On unlock les registres d'entrées/sorties, ainsi que les registres des PPS
     
     //Assignation des remappable pins
-    
+ 
 #if (DEFINED_UART == 1)
     _U1RXR = 78;
     _RP79R = 0b00001;

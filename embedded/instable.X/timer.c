@@ -56,8 +56,8 @@ void InitTimer4(void){
     IEC1bits.T4IE = 1; // Enable Timer interrupt
     T4CONbits.TON = 1;
 }
-unsigned long timestamp = 0;
-unsigned long tick = 0;
+volatile unsigned long timestamp = 0;
+volatile unsigned long tick = 0;
 void __attribute__((interrupt, no_auto_psv)) _T4Interrupt(void){
     IFS1bits.T4IF = 0;
     timestamp += 1;

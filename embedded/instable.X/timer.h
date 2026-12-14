@@ -6,7 +6,7 @@ void InitTimer23(void);
 void InitTimer4(void);
 void SetFreqTimer4(float freq);
 
-extern unsigned long timestamp;
-extern unsigned long tick;
+extern volatile unsigned long timestamp;
+extern volatile unsigned long tick;
 
 #endif /* TIMER_H */
