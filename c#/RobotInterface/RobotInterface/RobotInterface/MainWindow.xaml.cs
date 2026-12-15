@@ -13,6 +13,7 @@ using System.Windows.Threading;
 using ExtendedSerialPort_NS;
 using System.IO.Ports;
 using System.Security.RightsManagement;
+using static System.Net.Mime.MediaTypeNames;
 
 
 namespace RobotInterface
@@ -60,7 +61,7 @@ namespace RobotInterface
 
         private void buttonSend_Click(object sender, RoutedEventArgs e)
         {
-            SendMessage();
+            SendMessage(textBoxEmission.Text.Trim());
         }
         private void buttonClear_Click(object sender, RoutedEventArgs e)
         {
@@ -71,7 +72,7 @@ namespace RobotInterface
         {
             if (e.Key == Key.Enter)
             {
-                SendMessage();
+                SendMessage(textBoxEmission.Text.Trim());
             }
         }
 
@@ -86,12 +87,16 @@ namespace RobotInterface
         }
 
 
-        private void SendMessage()
+        private void SendMessage(string message)
         {
-            string text = textBoxEmission.Text;
-            if (text != "" && text != "\n")
+            
+            if (!serialPort1.IsOpen)
             {
-                serialPort1.Write(text);
+                MessageBox.Show("Port COM7 pas co ");
+            }
+            if (message != "" && message != "\n")
+            {
+                serialPort1.Write(message);
 
                 /*
                 if (textBoxReception.Text != "")
