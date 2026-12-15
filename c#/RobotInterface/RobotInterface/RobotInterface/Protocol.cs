@@ -5,16 +5,25 @@ using System.Net.Sockets;
 using System.Text;
 using System.Threading.Tasks;
 
+using ExtendedSerialPort_NS;
+using System.IO.Ports;
+using System.Windows;
+
 namespace RobotInterface
 {
-    internal class Protocol
+    internal static class Protocol
     {
         public const byte SOF = 0xFE;
         byte CalculateChecksum(int msgFunction, int msgPayloadLength, byte[] msgPayload)
         {
             byte checksum = SOF;
-            byte[] msgFunctionBytes = BitConverter.GetBytes(msgFunction);
-            byte[] msgPayloadLengthBytes = BitConverter.GetBytes(msgPayloadLength);
+            byte[] msgFunctionBytes = new byte[2];
+            byte[] msgPayloadLengthBytes = new byte[2];
+
+            msgFunctionBytes[0] = (byte)((msgFunction >> 8) & 0x0F);
+            msgFunctionBytes[1] = (byte)(msgFunction & 0x0F);
+            msgPayloadLengthBytes[0] = (byte)((msgPayloadLength >> 8) & 0x0F); ;
+            msgPayloadLengthBytes[1] = (byte)(msgPayloadLength & 0x0F); ;
 
             for (int i = 0;  i < msgFunctionBytes.Length; i++)
             {
@@ -32,7 +41,7 @@ namespace RobotInterface
             return checksum;
         }
 
-        public void UartEncode(int msgFunction, int msgPayloadLength, byte[] msgPayload)
+        public byte[] UartEncodeAndSend(int msgFunction, int msgPayloadLength, byte[] msgPayload)
         {
             byte[] message = new byte[msgPayloadLength + 6];
 
@@ -50,6 +59,9 @@ namespace RobotInterface
             }
 
             message[msgPayloadLength + 5] = CalculateChecksum(msgFunction, msgPayloadLength, msgPayload);
+
+
+            return message;
         }
     }
 }
