@@ -64,6 +64,7 @@ int CB_TX1_GetDataSize(void)
 {
     //return size of data stored in circular buffer
     int dataSize;
+    
     if(cbTx1Head >= cbTx1Tail)
         dataSize = cbTx1Head - cbTx1Tail;
     else

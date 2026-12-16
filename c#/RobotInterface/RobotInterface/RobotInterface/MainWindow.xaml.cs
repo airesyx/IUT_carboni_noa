@@ -27,6 +27,7 @@ namespace RobotInterface
     {
         ExtendedSerialPort serialPort1;
         DispatcherTimer timerAffichage;
+        Protocol protocolHandler;
 
         Robot robot = new Robot();
         public MainWindow()
@@ -40,13 +41,17 @@ namespace RobotInterface
             timerAffichage.Interval = new TimeSpan(0, 0, 0, 0, 100);
             timerAffichage.Tick += TimerAffichage_Tick;
             timerAffichage.Start();
+
+            protocolHandler = new Protocol(serialPort1);
         }
 
         private void TimerAffichage_Tick(object? sender, EventArgs e)
         {
             for (int i = 0; i < robot.byteListReceived.Count; i++)
             {
-                textBoxReception.Text += robot.byteListReceived.Dequeue().ToString("X2") + " ";
+                byte cByte = robot.byteListReceived.Dequeue();
+                protocolHandler.DecodeMessage(cByte);
+                textBoxReception.Text += cByte.ToString("X2") + " ";
             }
             
         }
@@ -78,12 +83,8 @@ namespace RobotInterface
 
         private void buttonTest_Click(object sender, RoutedEventArgs e)
         {
-            byte[] byteList = new byte[20];
-            for (int i = 0; i < 20; i++)
-            {
-                byteList[i] = (byte)(i*2);
-            }
-            serialPort1.Write(byteList, 0, 20);
+            byte[] msgPayload = Encoding.ASCII.GetBytes("Bonjour");
+            protocolHandler.UartEncodeAndSend((int)(0x0080), msgPayload.Length, msgPayload);
         }
 
 
@@ -96,19 +97,8 @@ namespace RobotInterface
             }
             if (message != "" && message != "\n")
             {
-                serialPort1.Write(message);
-
-                /*
-                if (textBoxReception.Text != "")
-                {
-                    text = "\nRecu : " + text;
-                }
-                else
-                {
-                    text = "Recu : " + text;
-                }
-                textBoxReception.AppendText(text);
-                */
+                byte[] msgPayload = Encoding.ASCII.GetBytes(message);
+                protocolHandler.UartEncodeAndSend((int)(0x0080), msgPayload.Length, msgPayload);
             }
             textBoxEmission.Clear();
         }

@@ -51,13 +51,13 @@ int main(void) {
 
     // Boucle Principale
     while (1) {
-
+        /*
         static unsigned long lastMesssageTick = 0;
         if ((tick - lastMesssageTick) >= 1000) {
             unsigned char message[4] = "blob";
             SendMessage((unsigned char*)&message, 4);
             lastMesssageTick = tick;
-        }
+        }*/
 
 
         static unsigned long lastRxRead = 0;
