@@ -7,17 +7,21 @@ using System.Threading.Tasks;
 
 using ExtendedSerialPort_NS;
 using System.IO.Ports;
+using System.CodeDom;
 
 namespace RobotInterface
 {
     public class Protocol
     {
         public const byte SOF = 0xFE;
+        public const int MAX_PAYLOAD_LENGTH = 256;
         private ExtendedSerialPort serialPort1;
+        Robot robot;
 
-        public Protocol(ExtendedSerialPort port)
+        public Protocol(ExtendedSerialPort port, Robot rob)
         {
             serialPort1 = port;
+            robot = rob;
         }
         public byte CalculateChecksum(int msgFunction, int msgPayloadLength, byte[] msgPayload)
         {
@@ -65,7 +69,12 @@ namespace RobotInterface
 
             message[msgPayloadLength + 5] = CalculateChecksum(msgFunction, msgPayloadLength, msgPayload);
 
-            serialPort1.Write(message, 0, message.Length);
+            //serialPort1.Write(message, 0, message.Length);
+
+            for (int i = 0; i<message.Length; i++)
+            {
+                robot.byteListReceived.Enqueue(message[i]);
+            }
         }
         
         public enum StateReception
@@ -82,9 +91,9 @@ namespace RobotInterface
         StateReception rcvState = StateReception.Waiting;
         int msgDecodedFunction = 0;
         int msgDecodedPayloadLength = 0;
-        byte[] msgDecodedPayload;
+        byte[] msgDecodedPayload = new byte[MAX_PAYLOAD_LENGTH];
         int msgDecodedPayloadIndex = 0;
-        private void DecodeMessage(byte c)
+        public void DecodeMessage(byte c)
         {
             switch (rcvState)
             {
@@ -98,41 +107,54 @@ namespace RobotInterface
 
                 case StateReception.FunctionMSB:
                     msgDecodedFunction = c<<8;
-                    rcvState = StateReception.FunctionMSB;
+                    rcvState = StateReception.FunctionLSB;
                     break;
 
                 case StateReception.FunctionLSB:
                     msgDecodedFunction |= c;
-                    rcvState = StateReception.FunctionLSB;
+                    rcvState = StateReception.PayloadLengthMSB;
                     break;
 
                 case StateReception.PayloadLengthMSB:
                     msgDecodedPayloadLength = 0;
                     msgDecodedPayloadLength = c << 8;
-                    rcvState = StateReception.PayloadLengthMSB;
+                    rcvState = StateReception.PayloadLengthLSB;
                     break;
 
                 case StateReception.PayloadLengthLSB:
                     msgDecodedPayloadLength |= c;
-                    msgDecodedPayloadIndex = 0;
-                    rcvState = StateReception.PayloadLengthLSB;
+                   
+                    if(msgDecodedPayloadLength > 0 && msgDecodedPayloadLength <= MAX_PAYLOAD_LENGTH)
+                    {
+                        msgDecodedPayload = new byte[msgDecodedPayloadLength];
+                        msgDecodedPayloadIndex = 0;
+                        rcvState = StateReception.Payload;
+                    }
+                    else
+                    {
+                        rcvState = StateReception.CheckSum;
+                    }
+                    
                     break;
 
                 case StateReception.Payload:
                     msgDecodedPayload[msgDecodedPayloadIndex++] = c;
-                    if( msgDecodedPayloadIndex < msgDecodedPayloadLength)
+                    if( msgDecodedPayloadIndex >= msgDecodedPayloadLength)
                     {
                         rcvState = StateReception.CheckSum;
                     }
                 break;
 
                 case StateReception.CheckSum:
-                    
+                    byte receivedChecksum = c;
+                    byte calculatedChecksum = CalculateChecksum(msgDecodedFunction, msgDecodedPayloadLength, msgDecodedPayload);
+                    robot.byteListReceived.Enqueue(calculatedChecksum);
                     if (calculatedChecksum == receivedChecksum)
                     {
-                        //Success, on a un message valide
+                        CodeThrowExceptionStatement("a");
                     }
-                break;
+                    rcvState = StateReception.Waiting;
+                    break;
 
                 default:
                     rcvState = StateReception.Waiting;

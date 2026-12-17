@@ -42,7 +42,7 @@ namespace RobotInterface
             timerAffichage.Tick += TimerAffichage_Tick;
             timerAffichage.Start();
 
-            protocolHandler = new Protocol(serialPort1);
+            protocolHandler = new Protocol(serialPort1, robot);
         }
 
         private void TimerAffichage_Tick(object? sender, EventArgs e)
@@ -83,7 +83,7 @@ namespace RobotInterface
 
         private void buttonTest_Click(object sender, RoutedEventArgs e)
         {
-            byte[] msgPayload = Encoding.ASCII.GetBytes("Bonjour");
+            byte[] msgPayload = Encoding.ASCII.GetBytes("B");
             protocolHandler.UartEncodeAndSend((int)(0x0080), msgPayload.Length, msgPayload);
         }
 
