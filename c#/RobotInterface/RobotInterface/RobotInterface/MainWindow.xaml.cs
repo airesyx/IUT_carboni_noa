@@ -42,7 +42,7 @@ namespace RobotInterface
             timerAffichage.Tick += TimerAffichage_Tick;
             timerAffichage.Start();
 
-            protocolHandler = new Protocol(serialPort1, robot);
+            protocolHandler = new Protocol(serialPort1);
         }
 
         private void TimerAffichage_Tick(object? sender, EventArgs e)

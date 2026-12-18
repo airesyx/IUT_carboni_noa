@@ -12,6 +12,7 @@
 #include "UART.h"
 #include "CB_TX1.h"
 #include "CB_RX1.h"
+#include "Supervision_Protocol.h"
 
 unsigned char stateRobot;
 
@@ -48,27 +49,18 @@ int main(void) {
     LED_ORANGE_2 = 0;
     LED_ROUGE_2 = 0;
     LED_VERTE_2 = 0;
-
+    
+    unsigned char by[5] = {0x15,0x16,0x17,0x18,0x19};
+    
     // Boucle Principale
     while (1) {
-        /*
-        static unsigned long lastMesssageTick = 0;
-        if ((tick - lastMesssageTick) >= 1000) {
-            unsigned char message[4] = "blob";
-            SendMessage((unsigned char*)&message, 4);
-            lastMesssageTick = tick;
-        }*/
-
-
-        static unsigned long lastRxRead = 0;
-        //        if((tick - lastRxRead) >= 1000){
+        
         int i;
         for (i = 0; i < CB_RX1_GetDataSize(); i++) {
             unsigned char c = CB_RX1_Get();
             SendMessage(&c, 1);
+            
         }
-        //            lastRxRead = tick;
-        //        }
 
         if (robotState.active) {
             if (timestamp >= 60000 || BT2) {
