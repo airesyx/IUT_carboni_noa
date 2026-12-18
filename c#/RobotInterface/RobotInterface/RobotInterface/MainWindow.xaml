@@ -24,23 +24,31 @@
         </GroupBox>
         <Grid Grid.Row="1" Grid.Column="0">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="15"/>
                 <ColumnDefinition Width="1*"/>
-                <ColumnDefinition Width="15"/>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="1*"/>
             </Grid.ColumnDefinitions>
             <Grid.RowDefinitions>
                 <RowDefinition Height="1*" />
                 <RowDefinition Height="1*"/>
             </Grid.RowDefinitions>
-            <Rectangle Grid.Column="1" Grid.Row="1"/>
+            <Rectangle Grid.Column="1" Grid.Row="0" Width="Auto" Stroke="Black"/>
             <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Left" VerticalAlignment="Center" >
-                <Label Width="50" Content="Front" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="0"/>
-                <Button x:Name="ledVFront" Content="V" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="15" Height="15" Margin="5 0 10 0"/>
-                <Button x:Name="ledRFront" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="15" Height="15" Margin="5 0 10 0"/>
-                <Button x:Name="ledOFront" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="15" Height="15" Margin="5 0 10 0"/>
-                <Button x:Name="ledBFront" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="15" Height="15" Margin="5 0 10 0"/>
-                <Button x:Name="ledWFront" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="15" Height="15" Margin="5 0 10 0"/>
-
+                <Label Width="50" Content="Front" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="0" Margin="5 0 0 0"/>
+                <Button x:Name="ledVFront" Content="V" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="10 0 0 0"/>
+                <Button x:Name="ledRFront" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledOFront" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledBFront" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledWFront" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 5 0"/>
+            </StackPanel>
+            <Rectangle Grid.Column="1" Grid.Row="1" Width="Auto" Stroke="Black"/>
+            <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Center" >
+                <Label Width="50" Content="Back" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="0" Margin="5 0 0 0"/>
+                <Button x:Name="ledVBack" Content="V" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="10 0 0 0"/>
+                <Button x:Name="ledRBack" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledOBack" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledBBack" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledWBack" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 5 0"/>
             </StackPanel>
         </Grid>
         <StackPanel Orientation="Horizontal" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="1" HorizontalAlignment="left" VerticalAlignment="Center" Margin="0 0 10 0">
@@ -51,16 +59,17 @@
         <Grid Grid.Row="2" Grid.ColumnSpan="2">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="10"/>
-                <ColumnDefinition Width="1*"/>
-                <ColumnDefinition Width="1.5*"/>
-                <ColumnDefinition Width="1.5*"/>
-                <ColumnDefinition Width="1*"/>
-                <ColumnDefinition Width="1*"/>
-                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="84*"/>
+                <ColumnDefinition Width="27*"/>
+                <ColumnDefinition Width="167*"/>
+                <ColumnDefinition Width="167*"/>
+                <ColumnDefinition Width="111*"/>
+                <ColumnDefinition Width="111*"/>
+                <ColumnDefinition Width="111*"/>
                 <ColumnDefinition Width="10"/>
             </Grid.ColumnDefinitions>
 
-            <GroupBox x:Name="Bla" Header="BlaBla" Grid.Column="1" Grid.Row="0" Margin="10">
+            <GroupBox x:Name="Bla" Header="BlaBla" Grid.Column="1" Grid.Row="0" Margin="10,10,10,10" Grid.ColumnSpan="2">
 
             </GroupBox>
         </Grid>
