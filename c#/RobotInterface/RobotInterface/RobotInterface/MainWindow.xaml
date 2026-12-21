@@ -25,6 +25,7 @@
         <Grid Grid.Row="1" Grid.Column="0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="100"/>
                 <ColumnDefinition Width="200"/>
                 <ColumnDefinition Width="1*"/>
             </Grid.ColumnDefinitions>
@@ -32,23 +33,24 @@
                 <RowDefinition Height="1*" />
                 <RowDefinition Height="1*"/>
             </Grid.RowDefinitions>
-            <Rectangle Grid.Column="1" Grid.Row="0" Width="Auto" Stroke="Black"/>
-            <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Left" VerticalAlignment="Center" >
-                <Label Width="50" Content="Front" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="0" Margin="5 0 0 0"/>
-                <Button x:Name="ledVFront" Content="V" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="10 0 0 0"/>
-                <Button x:Name="ledRFront" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledOFront" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledBFront" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledWFront" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 5 0"/>
+            <StackPanel Orientation="Horizontal" Grid.Column="2" Grid.Row="0" HorizontalAlignment="Left" VerticalAlignment="Center" >
+                <TextBlock Width="50" Text="Front" TextAlignment="Center" VerticalAlignment="Center" Padding="0" Margin="5 0 0 0"/>
+                <Button x:Name="ledGFront" Content="G" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="10 0 0 0"/>
+                <Button x:Name="ledRFront" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledOFront" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledBFront" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledWFront" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 5 0"/>
             </StackPanel>
-            <Rectangle Grid.Column="1" Grid.Row="1" Width="Auto" Stroke="Black"/>
-            <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Center" >
-                <Label Width="50" Content="Back" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="0" Margin="5 0 0 0"/>
-                <Button x:Name="ledVBack" Content="V" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="10 0 0 0"/>
-                <Button x:Name="ledRBack" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledOBack" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledBBack" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 0 0"/>
-                <Button x:Name="ledWBack" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="Gray" Width="18" Height="18" Margin="5 0 5 0"/>
+            <StackPanel Orientation="Horizontal" Grid.Column="2" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Center" >
+                <TextBlock Width="50" Text="Back" TextAlignment="Center" VerticalAlignment="Center" Padding="0" Margin="5 0 0 0"/>
+                <Button x:Name="ledGBack" Content="G" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="10 0 0 0"/>
+                <Button x:Name="ledRBack" Content="R" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledOBack" Content="O" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledBBack" Content="B" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 0 0"/>
+                <Button x:Name="ledWBack" Content="W" VerticalContentAlignment="Center" FontSize="8" Background="LightGray" Width="18" Height="18" Margin="5 0 5 0"/>
+            </StackPanel>
+            <StackPanel Orientation="Vertical" Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock>LED Monitoring</TextBlock>
             </StackPanel>
         </Grid>
         <StackPanel Orientation="Horizontal" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="1" HorizontalAlignment="left" VerticalAlignment="Center" Margin="0 0 10 0">
@@ -59,18 +61,69 @@
         <Grid Grid.Row="2" Grid.ColumnSpan="2">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="10"/>
-                <ColumnDefinition Width="84*"/>
-                <ColumnDefinition Width="27*"/>
-                <ColumnDefinition Width="167*"/>
-                <ColumnDefinition Width="167*"/>
-                <ColumnDefinition Width="111*"/>
-                <ColumnDefinition Width="111*"/>
-                <ColumnDefinition Width="111*"/>
+                <ColumnDefinition Width="65*"/>
+                <ColumnDefinition Width="50*"/>
+                <ColumnDefinition Width="50*"/>
+                <ColumnDefinition Width="50*"/>
+                <ColumnDefinition Width="50*"/>
+                <ColumnDefinition Width="50*"/>
+                <ColumnDefinition Width="50*"/>
                 <ColumnDefinition Width="10"/>
             </Grid.ColumnDefinitions>
 
-            <GroupBox x:Name="Bla" Header="BlaBla" Grid.Column="1" Grid.Row="0" Margin="10,10,10,10" Grid.ColumnSpan="2">
+            <GroupBox x:Name="IRSensorMonitoring" Header="IR Sensor Monitoring" FontSize="11" Grid.Column="1" Grid.Row="0" Margin="10,5,10,5">
+                <Viewbox Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <StackPanel Orientation="Vertical" >
+                        <StackPanel.Resources>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="FontSize" Value="9"/>
+                                <Setter Property="Margin" Value="2,1"/>
+                            </Style>
+                        </StackPanel.Resources>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock  Width="36" Text="ELeft :"/>
+                            <TextBlock x:Name="valueELeft" Width="36" Text="_________"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock  Width="36" Text="Left :"/>
+                            <TextBlock x:Name="valueLeft" Width="36" Text="_________"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock  Width="36" Text="Center :"/>
+                            <TextBlock x:Name="valueCenter" Width="36" Text="_________"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock  Width="36" Text="Right :"/>
+                            <TextBlock x:Name="valueRight" Width="36" Text="_________"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock  Width="36" Text="ERight :"/>
+                            <TextBlock x:Name="valueERight" Width="36" Text="_________"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Viewbox>
+            </GroupBox>
+            <GroupBox x:Name="MotorsMonitoring" Header="Motors Monitoring" FontSize="11" Grid.Column="2" Grid.Row="0" Margin="10,5,10,5">
+                <Viewbox Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <StackPanel Orientation="Vertical" >
+                        <StackPanel.Resources>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="FontSize" Value="8"/>
+                                <Setter Property="Margin" Value="2,0"/>
+                            </Style>
+                        </StackPanel.Resources>
 
+                        <StackPanel Orientation="Vertical">
+                            <TextBlock  Width="40" Text="Left :" HorizontalAlignment="Left"/>
+                            <TextBlock x:Name="valueLeftMotor" Width="50" Text="_________" TextAlignment="Center"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical">
+                            <TextBlock  Width="40" Text="Right :" HorizontalAlignment="Left"/>
+                            <TextBlock x:Name="valueRightMotor" Width="50" Text="_________" TextAlignment="Center"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Viewbox>
             </GroupBox>
         </Grid>
     </Grid>

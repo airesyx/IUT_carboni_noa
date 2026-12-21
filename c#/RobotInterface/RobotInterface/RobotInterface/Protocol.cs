@@ -81,16 +81,16 @@ namespace RobotInterface
             switch (rcvState)
             {
                 case StateReception.Waiting:
-                    if(c == 0xFE)
+                    if (c == 0xFE)
                     {
                         Debug.WriteLine("Debut");
                         rcvState = StateReception.FunctionMSB;
                     }
-                break;
+                    break;
 
                 case StateReception.FunctionMSB:
                     Debug.WriteLine("FunctionMSB");
-                    msgDecodedFunction = c<<8;
+                    msgDecodedFunction = c << 8;
                     rcvState = StateReception.FunctionLSB;
                     break;
 
@@ -109,10 +109,14 @@ namespace RobotInterface
                 case StateReception.PayloadLengthLSB:
                     Debug.WriteLine("PayloadLengthLSB");
                     msgDecodedPayloadLength |= c;
-                   
-                    if(msgDecodedPayloadLength > 0 && msgDecodedPayloadLength <= MAX_PAYLOAD_LENGTH)
+
+                    msgDecodedPayload = [];
+                    if(msgDecodedPayloadLength > MAX_PAYLOAD_LENGTH)
                     {
-                        msgDecodedPayload = new byte[msgDecodedPayloadLength];
+                        rcvState = StateReception.Waiting;
+                    }
+                    else if (msgDecodedPayloadLength > 0 && msgDecodedPayloadLength <= MAX_PAYLOAD_LENGTH)
+                    {
                         msgDecodedPayloadIndex = 0;
                         rcvState = StateReception.Payload;
                     }
@@ -139,6 +143,7 @@ namespace RobotInterface
                     Debug.WriteLine(calculatedChecksum.ToString("X2"));
                     if (calculatedChecksum == receivedChecksum)
                     {
+                        
                         Debug.WriteLine("youhou");
                     }
                     rcvState = StateReception.Waiting;
